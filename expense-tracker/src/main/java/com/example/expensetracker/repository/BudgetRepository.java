@@ -1,0 +1,6 @@
+package com.example.expensetracker.repository;
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.example.expensetracker.entity.Budget;
+
+public interface BudgetRepository extends JpaRepository<Budget, Long> {
+}
